@@ -27,12 +27,12 @@ Throughout this website, you'll be able to find additional information about my 
 
 <section class="resume-band" id="resume">
   <div class="resume-thumb">
-    <a href="/files/Resume_AlexeiHabermehl.pdf" target="_blank" rel="noopener"><img src="/files/resume-preview.jpg" alt="Preview of Alexei Habermehl's one-page resume"></a>
+    <a href="/files/Resume_Habermehl_2026-12-09.pdf" target="_blank" rel="noopener"><img src="/files/resume-preview.jpg" alt="Preview of Alexei Habermehl's one-page resume"></a>
   </div>
   <div class="resume-text">
     <h2>Resume</h2>
     <p>A one-page summary of my education, my experience in research, teaching, and finance, and my skills and certifications.</p>
-    <a class="resume-btn" href="/files/Resume_AlexeiHabermehl.pdf" download>Download my resume &#8250;</a>
-    <a class="resume-view" href="/files/Resume_AlexeiHabermehl.pdf" target="_blank" rel="noopener">Or view it in your browser</a>
+    <a class="resume-btn" href="/files/Resume_Habermehl_2026-12-09.pdf" download>Download my resume &#8250;</a>
+    <a class="resume-view" href="/files/Resume_Habermehl_2026-12-09.pdf" target="_blank" rel="noopener">Or view it in your browser</a>
   </div>
 </section>
