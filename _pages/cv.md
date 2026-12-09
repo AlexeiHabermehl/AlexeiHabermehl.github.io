@@ -42,6 +42,11 @@ author_profile: true
   <p>Minor in Chinese Language</p>
 </div>
 
+<div class="cv-entry">
+  <div class="cv-row"><strong>Shanghai Foreign Language School</strong><span class="cv-date">2019</span></div>
+  <p class="cv-sub">Shanghai, CN</p>
+</div>
+
 <h2>Experience</h2><hr />
 
 <div class="cv-entry">
