@@ -32,7 +32,7 @@ author_profile: true
 <h2>Education</h2><hr />
 
 <div class="cv-entry">
-  <div class="cv-row"><strong>M.S., Data Analytics &amp; AI</strong><span class="cv-date">Expected April 2027</span></div>
+  <div class="cv-row"><strong>M.S., Business Analytics &amp; AI</strong><span class="cv-date">Expected April 2027</span></div>
   <p class="cv-sub">Kogod School of Business, American University, Washington, D.C.</p>
 </div>
 
