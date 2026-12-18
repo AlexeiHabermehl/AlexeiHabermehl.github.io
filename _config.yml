@@ -184,6 +184,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  obhr:
+    output: true
+    permalink: /:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -237,6 +240,14 @@ defaults:
   - scope:
       path: ""
       type: talks
+    values:
+      layout: talk
+      author_profile: true
+      share: true
+  # _obhr
+  - scope:
+      path: ""
+      type: obhr
     values:
       layout: talk
       author_profile: true
